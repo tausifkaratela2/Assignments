@@ -1,0 +1,7 @@
+{"prompt": "Explain this topic simply, with one example: LoRA", "response": "LoRA freezes the original model and trains small low-rank matrices. Example: like adding notes to a textbook instead of rewriting it."}
+{"prompt": "Explain this topic simply, with one example: Photosynthesis", "response": "Plants use light to turn water and carbon dioxide into glucose and oxygen. Example: a leaf in sunlight making its own food."}
+{"prompt": "Write 3 short questions that test understanding of: LoRA", "response": "1. What stays frozen in LoRA?\n2. What gets trained?\n3. Why does LoRA save memory?"}
+{"prompt": "Write 3 short questions that test understanding of: Photosynthesis", "response": "1. What are the inputs?\n2. What are the outputs?\n3. Why is light needed?"}
+{"prompt": "Question: How does QLoRA differ from LoRA?\nStudent answer: It uses less memory.\nGive a score out of 5, then one or two sentences of feedback.", "response": "Score: 3/5\nCorrect, but explain why: the frozen base model is loaded in 4-bit."}
+{"prompt": "Question: What are the outputs of photosynthesis?\nStudent answer: Glucose and oxygen.\nGive a score out of 5, then one or two sentences of feedback.", "response": "Score: 5/5\nComplete and accurate."}
+{"prompt": "Question: What stays frozen in LoRA?\nStudent answer: The adapters.\nGive a score out of 5, then one or two sentences of feedback.", "response": "Score: 1/5\nNot quite. The original model weights stay frozen; the adapters are trained."}
